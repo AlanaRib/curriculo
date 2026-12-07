@@ -1,6 +1,6 @@
 # Currículo — Alana Cristina de Moraes Ribeiro
 
-Currículo profissional desenvolvido em HTML, CSS e JavaScript, com foco em apresentar minha trajetória acadêmica, experiência profissional e conhecimentos na área de tecnologia.
+Currículo profissional desenvolvido em HTML, CSS e JavaScript, com foco em apresentar minha formação complementar, experiência profissional e conhecimentos na área de tecnologia.
 
 ## 🌐 Acesso
 
@@ -25,7 +25,7 @@ O projeto também utiliza recursos de interação para tornar a navegação mais
 O currículo apresenta:
 
 - Experiência profissional
-- Formação acadêmica e cursos
+- Formação complementar e cursos
 - Stack profissional
 - Tecnologias e ferramentas utilizadas
 - Informações de contato
