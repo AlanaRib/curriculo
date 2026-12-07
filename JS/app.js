@@ -10,7 +10,7 @@ const translations = {
         languageSelector: "Selecionar idioma",
         resumeLabel: "Currículo",
         contactHeading: "Contato",
-        introOne: "Técnica de Informática e estudante de Análise e Desenvolvimento de Sistemas, com experiência em suporte técnico, automação de processos e integração de sistemas. Atuo no desenvolvimento de soluções que conectam ferramentas, organizam informações e apoiam as rotinas da empresa, utilizando n8n, APIs e inteligência artificial.",
+        introOne: "Técnica de Informática, com experiência em suporte técnico, automação de processos e integração de sistemas. Atuo no desenvolvimento de soluções que conectam ferramentas, organizam informações e apoiam as rotinas da empresa, utilizando n8n, APIs e inteligência artificial.",
         introTwo: "Tenho especial interesse em desenvolvimento web e criação de interfaces, com prática em HTML, CSS e JavaScript. Também utilizo ferramentas de inteligência artificial como apoio ao desenvolvimento e à prototipação, buscando transformar necessidades do dia a dia em soluções funcionais.",
         location: "Curitiba — PR",
         experienceHeading: "Experiência profissional",
@@ -30,8 +30,6 @@ const translations = {
         bomJesusBulletTwo: "Acompanhamento e controle de despesas.",
         bomJesusBulletThree: "Utilização de Excel e Word para apoiar as atividades administrativas.",
         educationHeading: "Formação",
-        educationOneTitle: "Análise e Desenvolvimento de Sistemas",
-        educationOneDate: "Conclusão prevista 12/2027",
         educationTwoTitle: "Assistente de Tecnologia da Informação",
         educationTwoDate: "Concluído 20/09/2022",
         educationThreeTitle: "Assistente Administrativo",
@@ -45,7 +43,7 @@ const translations = {
         developmentHeading: "Desenvolvimento",
         languageItems: ["Inglês fluente", "Espanhol intermediário"],
         footerCredit: "Desenvolvido por Alana Cristina de Moraes Ribeiro",
-        footerUpdated: "Última atualização em 28/10/2026"
+        footerUpdated: "Última atualização em 07/12/2026"
     },
     en: {
         documentTitle: "Resume — Alana Cristina de Moraes Ribeiro",
@@ -53,7 +51,7 @@ const translations = {
         languageSelector: "Select language",
         resumeLabel: "Resume",
         contactHeading: "Contact",
-        introOne: "IT Support Technician and Systems Analysis and Development student with experience in technical support, process automation, and system integrations. I develop solutions that connect tools, organize information, and support company workflows using n8n, APIs, and artificial intelligence.",
+        introOne: "IT Support Technician with experience in technical support, process automation, and system integrations. I develop solutions that connect tools, organize information, and support company workflows using n8n, APIs, and artificial intelligence.",
         introTwo: "I am particularly interested in web development and interface design, with hands-on experience in HTML, CSS, and JavaScript. I also use artificial intelligence tools to support development and prototyping, turning everyday needs into functional solutions.",
         location: "Curitiba, Paraná, Brazil",
         experienceHeading: "Professional Experience",
@@ -73,8 +71,6 @@ const translations = {
         bomJesusBulletTwo: "Monitored and tracked expenses.",
         bomJesusBulletThree: "Used Excel and Word to support administrative activities.",
         educationHeading: "Education & Training",
-        educationOneTitle: "Technology Degree in Systems Analysis and Development",
-        educationOneDate: "Expected graduation: Dec 2027",
         educationTwoTitle: "Information Technology Assistant",
         educationTwoDate: "Completed: Sep 20, 2022",
         educationThreeTitle: "Administrative Assistant",
@@ -88,7 +84,7 @@ const translations = {
         developmentHeading: "Development & Automation",
         languageItems: ["English — Fluent", "Spanish — Intermediate", "Portuguese (Brazil) — Fluent"],
         footerCredit: "Developed by Alana Cristina de Moraes Ribeiro",
-        footerUpdated: "Last updated: October 28, 2026"
+        footerUpdated: "Last updated: December 7, 2026"
     }
 };
 
